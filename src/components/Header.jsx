@@ -10,7 +10,7 @@ export default function Header({ page, setPage }) {
       <nav className="main-nav" aria-label="Основная навигация">
         {links.map(link => <button key={link.id} className={page === link.id ? 'active' : ''} onClick={() => setPage(link.id)}>{link.label}</button>)}
       </nav>
-      <a className="header-link" href="tel:+70000000000">Связаться с нами</a>
+      <a className="header-link" href="tel:+79281072002">Связаться с нами</a>
     </div>
   </header>;
 }

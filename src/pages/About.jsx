@@ -17,9 +17,8 @@ export default function About() {
       <div className="eyebrow blue">ОТКРЫТОСТЬ И ДОВЕРИЕ</div><h2>Документы и качество</h2>
       <p className="muted">Раздел для оригиналов документов, подтверждающих качество воды и законность деятельности производителя.</p>
       <div className="document-list">
-        <Document title="Сертификаты и декларации" detail="Официальные документы на продукцию" />
-        <Document title="Лабораторные исследования" detail="Результаты исследований состава и безопасности воды" />
-        <Document title="Документы на скважину и производство" detail="Документы, подтверждающие законность деятельности" />
+        <Document title="Лицензия" detail="Официальные документы на продукцию" href="/artez/documents/Litsenzia_s_prilozheniem_Stroi_774_lyux.pdf" />
+        <Document title="Лабораторные исследования" detail="Результаты исследований состава и безопасности воды" href="/artez/documents/2022MO_V513.pdf" />
       </div>
       <p className="hint">Перед публикацией добавьте оригиналы документов в формате PDF.</p>
     </div></section>
